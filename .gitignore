@@ -1,0 +1,16 @@
+.env
+.env.*
+!.env.example
+
+tmp/
+test-results/
+
+.DS_Store
+Thumbs.db
+*.log
+
+node_modules/
+vendor/
+
+wp-content/uploads/
+wp-content/cache/

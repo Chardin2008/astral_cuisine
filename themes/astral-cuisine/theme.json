@@ -1,0 +1,48 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/theme.json",
+  "version": 3,
+  "settings": {
+    "appearanceTools": true,
+    "color": {
+      "palette": [
+        { "slug": "cosmic-ivory", "color": "#FAF7F0", "name": "Cosmic Ivory" },
+        { "slug": "moon-milk", "color": "#F1EEE7", "name": "Moon Milk" },
+        { "slug": "opal-mist", "color": "#DDE6E4", "name": "Opal Mist" },
+        { "slug": "celestial-blue", "color": "#D7E7F2", "name": "Celestial Blue" },
+        { "slug": "eclipse-navy", "color": "#1E2936", "name": "Eclipse Navy" },
+        { "slug": "stellar-gold", "color": "#D6B66D", "name": "Stellar Gold" },
+        { "slug": "rose-cosmos", "color": "#D8A7A0", "name": "Rose Cosmos" }
+      ]
+    },
+    "layout": {
+      "contentSize": "760px",
+      "wideSize": "1180px"
+    },
+    "typography": {
+      "fluid": false,
+      "fontFamilies": [
+        {
+          "fontFamily": "\"Inter\", \"Segoe UI\", sans-serif",
+          "name": "Inter",
+          "slug": "inter"
+        },
+        {
+          "fontFamily": "\"Cormorant Garamond\", Georgia, serif",
+          "name": "Editorial Serif",
+          "slug": "editorial-serif"
+        }
+      ]
+    }
+  },
+  "styles": {
+    "color": {
+      "background": "#FAF7F0",
+      "text": "#1D242D"
+    },
+    "typography": {
+      "fontFamily": "\"Inter\", \"Segoe UI\", sans-serif",
+      "lineHeight": "1.65"
+    }
+  }
+}
+

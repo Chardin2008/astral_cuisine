@@ -1,0 +1,46 @@
+:root {
+  --cosmic-ivory: #FAF7F0;
+  --moon-milk: #F1EEE7;
+  --opal-mist: #DDE6E4;
+  --celestial-blue: #D7E7F2;
+  --eclipse-navy: #1E2936;
+  --stellar-gold: #D6B66D;
+  --text-main: #1D242D;
+  --text-muted: #69727D;
+}
+
+.editor-styles-wrapper {
+  background: var(--cosmic-ivory);
+  color: var(--text-main);
+  font-family: Inter, "Segoe UI", Arial, sans-serif;
+  line-height: 1.65;
+}
+
+.editor-styles-wrapper h1,
+.editor-styles-wrapper h2,
+.editor-styles-wrapper h3 {
+  font-family: Georgia, "Times New Roman", serif;
+  font-weight: 500;
+  line-height: 1.08;
+}
+
+.editor-styles-wrapper h1 {
+  font-size: 56px;
+}
+
+.editor-styles-wrapper h2 {
+  font-size: 42px;
+}
+
+.editor-styles-wrapper p {
+  color: var(--text-muted);
+  font-size: 17px;
+}
+
+.editor-styles-wrapper .wp-block-button__link {
+  border-radius: 999px;
+  background: var(--eclipse-navy);
+  color: #fff;
+  font-weight: 700;
+}
+

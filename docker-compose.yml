@@ -1,0 +1,62 @@
+name: astral_cuisine
+
+services:
+  db:
+    image: mysql:8.0
+    container_name: astral_cuisine_db
+    restart: unless-stopped
+    environment:
+      MYSQL_DATABASE: ${MYSQL_DATABASE:-astral_cuisine}
+      MYSQL_USER: ${MYSQL_USER:-astral_cuisine}
+      MYSQL_PASSWORD: ${MYSQL_PASSWORD:?Set MYSQL_PASSWORD in .env}
+      MYSQL_ROOT_PASSWORD: ${MYSQL_ROOT_PASSWORD:?Set MYSQL_ROOT_PASSWORD in .env}
+    volumes:
+      - astral_cuisine_db_data:/var/lib/mysql
+    networks:
+      - astral_cuisine_net
+
+  wordpress:
+    image: wordpress:latest
+    container_name: astral_cuisine_wordpress
+    restart: unless-stopped
+    depends_on:
+      - db
+    ports:
+      - "${WORDPRESS_PORT:-8096}:80"
+    environment:
+      WORDPRESS_DB_HOST: db:3306
+      WORDPRESS_DB_USER: ${MYSQL_USER:-astral_cuisine}
+      WORDPRESS_DB_PASSWORD: ${MYSQL_PASSWORD:?Set MYSQL_PASSWORD in .env}
+      WORDPRESS_DB_NAME: ${MYSQL_DATABASE:-astral_cuisine}
+    volumes:
+      - astral_cuisine_wordpress_data:/var/www/html
+    networks:
+      - astral_cuisine_net
+
+  wpcli:
+    image: wordpress:cli
+    container_name: astral_cuisine_wpcli
+    depends_on:
+      - db
+      - wordpress
+    environment:
+      WORDPRESS_DB_HOST: db:3306
+      WORDPRESS_DB_USER: ${MYSQL_USER:-astral_cuisine}
+      WORDPRESS_DB_PASSWORD: ${MYSQL_PASSWORD:?Set MYSQL_PASSWORD in .env}
+      WORDPRESS_DB_NAME: ${MYSQL_DATABASE:-astral_cuisine}
+    volumes:
+      - astral_cuisine_wordpress_data:/var/www/html
+    networks:
+      - astral_cuisine_net
+    profiles:
+      - tools
+
+volumes:
+  astral_cuisine_db_data:
+    name: astral_cuisine_db_data
+  astral_cuisine_wordpress_data:
+    name: astral_cuisine_wordpress_data
+
+networks:
+  astral_cuisine_net:
+    name: astral_cuisine_net

@@ -1,0 +1,13 @@
+<svg width="310" height="74" viewBox="0 0 310 74" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title">
+  <title id="title">Astral Cuisine</title>
+  <rect x="2" y="2" width="70" height="70" rx="24" fill="#FAF7F0" stroke="#D6B66D" stroke-width="2"/>
+  <ellipse cx="37" cy="37" rx="26" ry="13" stroke="#1E2936" stroke-width="2"/>
+  <path d="M22 45L34 24H38L52 45H47L43.8 39.8H29.2L26.2 45H22ZM31.4 36H41.6L36.4 28L31.4 36Z" fill="#1E2936"/>
+  <circle cx="58" cy="28" r="4" fill="#D6B66D"/>
+  <path d="M94 24H105.5L121 58H111.4L108.7 51.5H90.3L87.7 58H78.5L94 24ZM93.2 44.5H105.8L99.4 29.3L93.2 44.5Z" fill="#1E2936"/>
+  <path d="M125 41.2C125 30.8 132.9 23.2 143.4 23.2C149.8 23.2 154.8 25.6 158.1 30.2L151.7 35.1C149.6 32.4 146.9 30.9 143.6 30.9C138.1 30.9 134.2 35.1 134.2 41.2C134.2 47.3 138.1 51.5 143.6 51.5C146.9 51.5 149.6 50 151.7 47.3L158.1 52.2C154.8 56.8 149.8 59.2 143.4 59.2C132.9 59.2 125 51.6 125 41.2Z" fill="#1E2936"/>
+  <path d="M174 31H292" stroke="#D6B66D" stroke-width="1.5" stroke-linecap="round"/>
+  <path d="M174 45H260" stroke="#DDE6E4" stroke-width="1.5" stroke-linecap="round"/>
+  <text x="174" y="25" fill="#1E2936" font-family="Georgia, serif" font-size="18" font-weight="600">Astral Cuisine</text>
+  <text x="174" y="62" fill="#69727D" font-family="Arial, sans-serif" font-size="10" letter-spacing="2">LIGHT ATELIER</text>
+</svg>
